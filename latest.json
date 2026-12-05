@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T17:55:44.489066+00:00",
+  "generated_at": "2026-12-05T20:56:03.502391+00:00",
   "report_date": "2026-12-05",
   "timezone": "America/Regina",
   "valid_until": "2026-12-06T06:00:00-06:00",
@@ -10,15 +10,17 @@
     "status": "frozen",
     "quality": {
       "season": 2026,
-      "completed_games": 463,
-      "missing_xg_games": []
+      "completed_games": 465,
+      "missing_xg_games": [
+        "2026020464",
+        "2026020465"
+      ]
     },
     "slate": {
-      "schema_version": 1,
-      "kind": "nhl_v6_v7a",
+      "code_sha": "c69c400f385897f52028e5cb4837dc68162baaff",
       "frozen_at": "2026-12-05T17:55:47.615712+00:00",
       "input_sha256": "2b348e16eb68e835226c984334a9f0019c207167bd9f8fdf3bf1bf039844b08c",
-      "code_sha": "c69c400f385897f52028e5cb4837dc68162baaff",
+      "kind": "nhl_v6_v7a",
       "picks": [
         {
           "away": "DET",
@@ -260,7 +262,8 @@
           "v1_margin": -0.9417920145319862,
           "winner": "DAL"
         }
-      ]
+      ],
+      "schema_version": 1
     }
   },
   "nfl": {
@@ -6336,60 +6339,88 @@
       "winner": "MIN"
     },
     {
-      "game_id": "2026020460",
-      "date": "2026-12-04",
-      "forecast_sha256": "7ba1dbf3ceccb3296009dba456856f386c42164e29b3dbe9cd09c363ea804fed",
-      "model": "nhl_v6_v7a",
-      "winner": "NYI",
       "actual_winner": "SJS",
-      "home_score": 2,
       "away_score": 3,
       "correct": false,
+      "date": "2026-12-04",
+      "forecast_sha256": "7ba1dbf3ceccb3296009dba456856f386c42164e29b3dbe9cd09c363ea804fed",
+      "game_id": "2026020460",
+      "graded_at": "2026-12-05T17:55:51.609433+00:00",
+      "home_score": 2,
+      "model": "nhl_v6_v7a",
       "rank": 3,
       "top25": false,
-      "graded_at": "2026-12-05T17:55:51.609433+00:00"
+      "winner": "NYI"
     },
     {
-      "game_id": "2026020461",
-      "date": "2026-12-04",
-      "forecast_sha256": "7ba1dbf3ceccb3296009dba456856f386c42164e29b3dbe9cd09c363ea804fed",
-      "model": "nhl_v6_v7a",
-      "winner": "STL",
       "actual_winner": "STL",
-      "home_score": 3,
       "away_score": 0,
       "correct": true,
+      "date": "2026-12-04",
+      "forecast_sha256": "7ba1dbf3ceccb3296009dba456856f386c42164e29b3dbe9cd09c363ea804fed",
+      "game_id": "2026020461",
+      "graded_at": "2026-12-05T17:55:51.609433+00:00",
+      "home_score": 3,
+      "model": "nhl_v6_v7a",
       "rank": 2,
       "top25": false,
-      "graded_at": "2026-12-05T17:55:51.609433+00:00"
+      "winner": "STL"
     },
     {
-      "game_id": "2026020462",
-      "date": "2026-12-04",
-      "forecast_sha256": "7ba1dbf3ceccb3296009dba456856f386c42164e29b3dbe9cd09c363ea804fed",
-      "model": "nhl_v6_v7a",
-      "winner": "BUF",
       "actual_winner": "BUF",
-      "home_score": 4,
       "away_score": 6,
       "correct": true,
-      "rank": 1,
-      "top25": true,
-      "graded_at": "2026-12-05T17:55:51.609433+00:00"
-    },
-    {
-      "game_id": "2026020463",
       "date": "2026-12-04",
       "forecast_sha256": "7ba1dbf3ceccb3296009dba456856f386c42164e29b3dbe9cd09c363ea804fed",
+      "game_id": "2026020462",
+      "graded_at": "2026-12-05T17:55:51.609433+00:00",
+      "home_score": 4,
       "model": "nhl_v6_v7a",
-      "winner": "ANA",
+      "rank": 1,
+      "top25": true,
+      "winner": "BUF"
+    },
+    {
       "actual_winner": "ANA",
-      "home_score": 7,
       "away_score": 4,
       "correct": true,
+      "date": "2026-12-04",
+      "forecast_sha256": "7ba1dbf3ceccb3296009dba456856f386c42164e29b3dbe9cd09c363ea804fed",
+      "game_id": "2026020463",
+      "graded_at": "2026-12-05T17:55:51.609433+00:00",
+      "home_score": 7,
+      "model": "nhl_v6_v7a",
       "rank": 4,
       "top25": false,
-      "graded_at": "2026-12-05T17:55:51.609433+00:00"
+      "winner": "ANA"
+    },
+    {
+      "game_id": "2026020464",
+      "date": "2026-12-05",
+      "forecast_sha256": "bbf6d64ed2847471c37948ae54461eddd9fd1c5b1130b831e7adffc957debef5",
+      "model": "nhl_v6_v7a",
+      "winner": "BOS",
+      "actual_winner": "BOS",
+      "home_score": 6,
+      "away_score": 3,
+      "correct": true,
+      "rank": 7,
+      "top25": false,
+      "graded_at": "2026-12-05T20:56:09.536109+00:00"
+    },
+    {
+      "game_id": "2026020465",
+      "date": "2026-12-05",
+      "forecast_sha256": "bbf6d64ed2847471c37948ae54461eddd9fd1c5b1130b831e7adffc957debef5",
+      "model": "nhl_v6_v7a",
+      "winner": "FLA",
+      "actual_winner": "MTL",
+      "home_score": 4,
+      "away_score": 2,
+      "correct": false,
+      "rank": 10,
+      "top25": false,
+      "graded_at": "2026-12-05T20:56:09.536109+00:00"
     },
     {
       "actual_winner": "ANA",
@@ -10146,6 +10177,15 @@
           "top25_wins": 1,
           "top25_games": 1,
           "top25_accuracy": 1.0
+        },
+        "2026-12-05": {
+          "wins": 1,
+          "losses": 1,
+          "games": 2,
+          "accuracy": 0.5,
+          "top25_wins": 0,
+          "top25_games": 0,
+          "top25_accuracy": null
         }
       },
       "weekly": {
@@ -10204,10 +10244,10 @@
           "top25_accuracy": 0.6875
         },
         "2026-W49": {
-          "wins": 14,
-          "losses": 5,
-          "games": 19,
-          "accuracy": 0.7368421052631579,
+          "wins": 15,
+          "losses": 6,
+          "games": 21,
+          "accuracy": 0.7142857142857143,
           "top25_wins": 4,
           "top25_games": 5,
           "top25_accuracy": 0.8
@@ -10215,10 +10255,10 @@
       },
       "season_to_date_available_ledger": {
         "2026-27": {
-          "wins": 162,
-          "losses": 110,
-          "games": 272,
-          "accuracy": 0.5955882352941176,
+          "wins": 163,
+          "losses": 111,
+          "games": 274,
+          "accuracy": 0.5948905109489051,
           "top25_wins": 53,
           "top25_games": 81,
           "top25_accuracy": 0.654320987654321
@@ -11335,601 +11375,601 @@
   "source_receipts": [
     {
       "url": "https://icescope.app/",
-      "fetched_at": "2026-12-05T17:55:48.982739+00:00",
-      "sha256": "d265bf2c44cf8d076ac3873fc0406d7fabdd3d9d1b42dc6f8f94346d80cd4d33",
-      "bytes": 94726
+      "fetched_at": "2026-12-05T20:56:08.058473+00:00",
+      "sha256": "a162c954a1179be4917ce738b06c1f38117756a8a846a8a254609e86d3b6f149",
+      "bytes": 96054
     },
     {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-      "fetched_at": "2026-12-05T17:55:49.888778+00:00",
+      "fetched_at": "2026-12-05T20:56:08.313138+00:00",
       "sha256": "593d85d47bdb114783b13ff6fd90b33390e732980a7f0f30270166d3cdfa8869",
       "bytes": 12613098
     },
     {
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-      "fetched_at": "2026-12-05T17:55:49.062034+00:00",
-      "sha256": "7be645a3ecabd6eef263e251e153e2e3051b7153a42c6402a7f54cd688383f4d",
-      "bytes": 2193819
+      "fetched_at": "2026-12-05T20:56:08.124795+00:00",
+      "sha256": "5a25489800ec0928480f81515e246ca6ff06f34b551c985d4791f9126a40a37b",
+      "bytes": 2193816
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-01",
-      "fetched_at": "2026-12-05T17:55:44.724300+00:00",
+      "fetched_at": "2026-12-05T20:56:03.619253+00:00",
       "sha256": "b71476e614091d16d1ffdb488c528dc3306e6b23b2e7d91f8658c3972cfad255",
       "bytes": 2498
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-02",
-      "fetched_at": "2026-12-05T17:55:44.731909+00:00",
+      "fetched_at": "2026-12-05T20:56:03.617953+00:00",
       "sha256": "56e7adc81893c22edc6ab16a9493891554ca1c6b742a0df886edeebeea6a1494",
       "bytes": 2498
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-03",
-      "fetched_at": "2026-12-05T17:55:44.718574+00:00",
+      "fetched_at": "2026-12-05T20:56:03.609681+00:00",
       "sha256": "4abb4e47726fb62f11bb97163594da23b847382265a9dbcfbca4482b61700be6",
       "bytes": 2498
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-04",
-      "fetched_at": "2026-12-05T17:55:44.717189+00:00",
+      "fetched_at": "2026-12-05T20:56:03.644098+00:00",
       "sha256": "4343837e0db1210a0eaf329d6a0935df3d063ddaa98c954cccfc1b8889761551",
       "bytes": 2498
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-05",
-      "fetched_at": "2026-12-05T17:55:44.726643+00:00",
+      "fetched_at": "2026-12-05T20:56:03.629033+00:00",
       "sha256": "d52afe5466d8a7298efe5cf1f777590868912ad89afb75ffa58f50a6e9b487e0",
       "bytes": 2498
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-06",
-      "fetched_at": "2026-12-05T17:55:44.714583+00:00",
+      "fetched_at": "2026-12-05T20:56:03.617830+00:00",
       "sha256": "9d69dbb04720b11c7947fa9e2f917c6b78efb2314655c2c9b0ac744bf84295dd",
       "bytes": 2498
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-07",
-      "fetched_at": "2026-12-05T17:55:44.897512+00:00",
+      "fetched_at": "2026-12-05T20:56:03.699432+00:00",
       "sha256": "e053cc37a089635a389db18decf6bb2926dfe856919d77a664ec2faba02f26ca",
       "bytes": 2498
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-08",
-      "fetched_at": "2026-12-05T17:55:44.955841+00:00",
+      "fetched_at": "2026-12-05T20:56:03.731170+00:00",
       "sha256": "b81e6e1a361f11d7870c03975e1ee4c9ea782cd81557a63fe341afa0423e0fa6",
       "bytes": 2498
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-09",
-      "fetched_at": "2026-12-05T17:55:44.906817+00:00",
+      "fetched_at": "2026-12-05T20:56:03.711418+00:00",
       "sha256": "5bb4ca9a2318c0f4b428b6dbdee1885ac02a46fe01597f68cb7b5cf77006305a",
       "bytes": 2498
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-10",
-      "fetched_at": "2026-12-05T17:55:44.884880+00:00",
+      "fetched_at": "2026-12-05T20:56:03.726274+00:00",
       "sha256": "c2404279a8c4819143e9dc789e731bffa6e6dccee24e390bacfc4ea0991cbe78",
       "bytes": 2498
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-11",
-      "fetched_at": "2026-12-05T17:55:44.908889+00:00",
+      "fetched_at": "2026-12-05T20:56:03.752747+00:00",
       "sha256": "17465415d7b69fd0eecf00c1007c99071cf3b5594b02e8e40a231f0428ea933a",
       "bytes": 2498
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-12",
-      "fetched_at": "2026-12-05T17:55:44.890039+00:00",
+      "fetched_at": "2026-12-05T20:56:03.732047+00:00",
       "sha256": "8a8bf04109c2175d7bc891956c0c57123fbb86358e9d06f2987c9088e6771be9",
       "bytes": 2498
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-13",
-      "fetched_at": "2026-12-05T17:55:45.039437+00:00",
+      "fetched_at": "2026-12-05T20:56:03.809089+00:00",
       "sha256": "2cfae600309770ef263c8361d4bce10f4e8f4cd01d2012d632e8bad83289ae1b",
       "bytes": 2498
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-14",
-      "fetched_at": "2026-12-05T17:55:45.051494+00:00",
+      "fetched_at": "2026-12-05T20:56:03.791878+00:00",
       "sha256": "cec5b8e0fd5e801444010ab831302f92c4ecc35678a949b7f862dacbc5102243",
       "bytes": 2498
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-15",
-      "fetched_at": "2026-12-05T17:55:45.077974+00:00",
+      "fetched_at": "2026-12-05T20:56:03.829914+00:00",
       "sha256": "1dc9bc0c11e1a45a1b59e9e960785e390d2ee9d8e88a83e6ec779288c7119471",
       "bytes": 2498
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-16",
-      "fetched_at": "2026-12-05T17:55:45.139358+00:00",
+      "fetched_at": "2026-12-05T20:56:03.827385+00:00",
       "sha256": "ff0ca56fec8b6258a42fcee8f30454c2d6d62f01427b7ec8c45a29aa6572a6a5",
       "bytes": 2498
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-17",
-      "fetched_at": "2026-12-05T17:55:45.080496+00:00",
+      "fetched_at": "2026-12-05T20:56:03.823400+00:00",
       "sha256": "0ca9b8442d8d1a92877a030e418a8e33517d75d5c2d15a78ab5acfd5498b2d61",
       "bytes": 2498
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-18",
-      "fetched_at": "2026-12-05T17:55:45.108977+00:00",
+      "fetched_at": "2026-12-05T20:56:03.880423+00:00",
       "sha256": "cf82b1579a173af6b24fb73a53f1992fe0bd2ea86effba8eb9c46a1f79db98a4",
       "bytes": 2498
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-19",
-      "fetched_at": "2026-12-05T17:55:45.280684+00:00",
+      "fetched_at": "2026-12-05T20:56:03.843579+00:00",
       "sha256": "e51f4ab8de30b5b0770674d79c296d8848427293ec21fc6a238523d159b22cfb",
       "bytes": 44449
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-20",
-      "fetched_at": "2026-12-05T17:55:45.300344+00:00",
+      "fetched_at": "2026-12-05T20:56:03.849425+00:00",
       "sha256": "7e269f9cad335404b3b321fe7a1321a5b110b60a1d1768391980d8596a8f0db9",
       "bytes": 42657
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-21",
-      "fetched_at": "2026-12-05T17:55:45.350662+00:00",
+      "fetched_at": "2026-12-05T20:56:03.866489+00:00",
       "sha256": "bac2f0470da34046d1efb38ec239b14e4d9b0160c7b9b60208d076da2912fa2e",
       "bytes": 42734
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-22",
-      "fetched_at": "2026-12-05T17:55:45.190367+00:00",
+      "fetched_at": "2026-12-05T20:56:03.869736+00:00",
       "sha256": "efdb3457749681d91f24efc303b87fb27778f133770ea711bffe6efc44ca60ad",
       "bytes": 67904
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-23",
-      "fetched_at": "2026-12-05T17:55:45.232900+00:00",
+      "fetched_at": "2026-12-05T20:56:03.872936+00:00",
       "sha256": "de92fc7f8b979bc1e56204ae35b0ed315dea591c2c06496808f64f02518111e5",
       "bytes": 23953
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-24",
-      "fetched_at": "2026-12-05T17:55:45.269578+00:00",
+      "fetched_at": "2026-12-05T20:56:03.878924+00:00",
       "sha256": "f5184a37a324c07faed1e4657fae5bb28123a593e3a57ccc2a1b290cf4a94605",
       "bytes": 76705
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-25",
-      "fetched_at": "2026-12-05T17:55:45.305542+00:00",
+      "fetched_at": "2026-12-05T20:56:03.895559+00:00",
       "sha256": "bc7e92096131528b382b25ee552a51d6648f26ac6b3342abf5b5a76706065935",
       "bytes": 25708
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-26",
-      "fetched_at": "2026-12-05T17:55:45.373493+00:00",
+      "fetched_at": "2026-12-05T20:56:03.930082+00:00",
       "sha256": "01687ed50042207ea972462758f612e02c813ac90efc5b0531c76e0c142bca21",
       "bytes": 87937
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-27",
-      "fetched_at": "2026-12-05T17:55:45.392065+00:00",
+      "fetched_at": "2026-12-05T20:56:03.970832+00:00",
       "sha256": "465ed7040e460c3e82bc3d820bd0d6c1189b365e6b208be15d089432990e6eb1",
       "bytes": 2500
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-28",
-      "fetched_at": "2026-12-05T17:55:45.400710+00:00",
+      "fetched_at": "2026-12-05T20:56:03.955352+00:00",
       "sha256": "7b4c8e2a4b63396f8a042fa39c83f9820d253cd0a8daaeabb91e799fa9b597a4",
       "bytes": 2499
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-29",
-      "fetched_at": "2026-12-05T17:55:45.416422+00:00",
+      "fetched_at": "2026-12-05T20:56:04.030432+00:00",
       "sha256": "99134c5a78d3fdfa327e2c92dd15185bf4a2b743e060e2615a1349c9a0343152",
       "bytes": 34019
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-09-30",
-      "fetched_at": "2026-12-05T17:55:45.421777+00:00",
+      "fetched_at": "2026-12-05T20:56:04.029510+00:00",
       "sha256": "01b5ef1576db6128ac4dde367d187ebb6779894336b912d33a90b928fb74cd36",
       "bytes": 27406
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-01",
-      "fetched_at": "2026-12-05T17:55:45.458994+00:00",
+      "fetched_at": "2026-12-05T20:56:04.077274+00:00",
       "sha256": "74a68c5025853aad23fe0225a9a32fb526b09cf521eaf455fc42cd8c582eaaf8",
       "bytes": 68725
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-02",
-      "fetched_at": "2026-12-05T17:55:45.484437+00:00",
+      "fetched_at": "2026-12-05T20:56:04.088310+00:00",
       "sha256": "d369151074eb0f3a063352653fcb9becbd5935e672dd2676ee2f09c85b5cc403",
       "bytes": 36182
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-03",
-      "fetched_at": "2026-12-05T17:55:45.505286+00:00",
+      "fetched_at": "2026-12-05T20:56:04.129264+00:00",
       "sha256": "2223e4331fffbd7dc108d6080fc3654da83825bc4c027c80285310e0eb60a2ac",
       "bytes": 90792
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-04",
-      "fetched_at": "2026-12-05T17:55:45.513054+00:00",
+      "fetched_at": "2026-12-05T20:56:04.117264+00:00",
       "sha256": "4c63ed01196ae1be8262a324a4646c485c7f5733f17402ddb14355b734f14d14",
       "bytes": 35253
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-05",
-      "fetched_at": "2026-12-05T17:55:45.528664+00:00",
+      "fetched_at": "2026-12-05T20:56:04.162131+00:00",
       "sha256": "02f839caf43e4e01ef4a0361491a8009b32efdc47a7cd76ce61d5d3a061ae030",
       "bytes": 26001
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-06",
-      "fetched_at": "2026-12-05T17:55:45.540808+00:00",
+      "fetched_at": "2026-12-05T20:56:04.229869+00:00",
       "sha256": "14eda56a522b88b1065c617461a6dad48ce5b8ee6bd184be565262d089ed8910",
       "bytes": 73708
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-07",
-      "fetched_at": "2026-12-05T17:55:45.583980+00:00",
+      "fetched_at": "2026-12-05T20:56:04.215259+00:00",
       "sha256": "0dc08ea7c03ac70883984bb9519ce82dde60b2dcf98f1cc0d4123e0b3108e952",
       "bytes": 24654
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-08",
-      "fetched_at": "2026-12-05T17:55:45.611273+00:00",
+      "fetched_at": "2026-12-05T20:56:04.257742+00:00",
       "sha256": "d8c483929a6d04a325f3346c734159fd44664bf0278a2da678565e295d62c1ba",
       "bytes": 73584
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-09",
-      "fetched_at": "2026-12-05T17:55:45.631839+00:00",
+      "fetched_at": "2026-12-05T20:56:04.273255+00:00",
       "sha256": "e2a3faada5499d48380caca6673c8c42da107e695440b25e5fac4beda9973d8d",
       "bytes": 30307
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-10",
-      "fetched_at": "2026-12-05T17:55:45.635613+00:00",
+      "fetched_at": "2026-12-05T20:56:04.332541+00:00",
       "sha256": "3eb272be74411f27d96d260b20c7748a86257d227dd8125cf340ef3f18fec3d8",
       "bytes": 90616
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-11",
-      "fetched_at": "2026-12-05T17:55:45.655089+00:00",
+      "fetched_at": "2026-12-05T20:56:04.304149+00:00",
       "sha256": "a25f1a87279a54ea9072aa6b1588a2aabc92850a42bd5b29d355dc3b59618243",
       "bytes": 27082
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-12",
-      "fetched_at": "2026-12-05T17:55:45.651450+00:00",
+      "fetched_at": "2026-12-05T20:56:04.360423+00:00",
       "sha256": "0ec881691d56810469175b5b2c10f196b1a65304d27cda4f6e21ce61d946b166",
       "bytes": 24525
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-13",
-      "fetched_at": "2026-12-05T17:55:45.714430+00:00",
+      "fetched_at": "2026-12-05T20:56:04.425302+00:00",
       "sha256": "cf5c8327e027d04333e09fd65b9a140f8763760fb5e210d60d1c8054b1ff9095",
       "bytes": 128816
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-14",
-      "fetched_at": "2026-12-05T17:55:45.738194+00:00",
+      "fetched_at": "2026-12-05T20:56:04.287705+00:00",
       "sha256": "8dae7884a9bb59d2f1be7625c4730e561eb059c4850a478f7321768acf779414",
       "bytes": 17306
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-15",
-      "fetched_at": "2026-12-05T17:55:45.760239+00:00",
+      "fetched_at": "2026-12-05T20:56:04.455828+00:00",
       "sha256": "8ed892404aacca8db62a5cfc5c07aafc3ac24f832f7e122ee049017985bcb183",
       "bytes": 82048
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-16",
-      "fetched_at": "2026-12-05T17:55:45.748754+00:00",
+      "fetched_at": "2026-12-05T20:56:04.427882+00:00",
       "sha256": "ccc45b00d82ee59da1e176c6421083c88737467f8d70a0619202cbab7e0869c2",
       "bytes": 17804
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-17",
-      "fetched_at": "2026-12-05T17:55:45.771799+00:00",
+      "fetched_at": "2026-12-05T20:56:04.501885+00:00",
       "sha256": "77c268c8444f011f0fff23526a09f540325e9c22fb6fa18a5e3322e4c84a9c1b",
       "bytes": 98225
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-18",
-      "fetched_at": "2026-12-05T17:55:45.773919+00:00",
+      "fetched_at": "2026-12-05T20:56:04.489060+00:00",
       "sha256": "0885c7c8688ce2fe0fa34ca204c33539d329dacf0e6d0f84e892683eb6b422b8",
       "bytes": 13667
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-19",
-      "fetched_at": "2026-12-05T17:55:45.829511+00:00",
+      "fetched_at": "2026-12-05T20:56:04.503750+00:00",
       "sha256": "b29bcbc524f73cf5e8953be77c5b74c145a446299ca17832c95e79607d860140",
       "bytes": 31948
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-20",
-      "fetched_at": "2026-12-05T17:55:45.865803+00:00",
+      "fetched_at": "2026-12-05T20:56:04.593362+00:00",
       "sha256": "c6d123957ee6fa0b23105db99ba60b0f1bf1a2471e39c1c7a1c64610c499110b",
       "bytes": 83703
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-21",
-      "fetched_at": "2026-12-05T17:55:45.869256+00:00",
+      "fetched_at": "2026-12-05T20:56:04.578018+00:00",
       "sha256": "494ae79ec00fb47819abe5d7e5d088354df0c3d508590c6f6f34529f348af3c4",
       "bytes": 14669
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-22",
-      "fetched_at": "2026-12-05T17:55:45.887055+00:00",
+      "fetched_at": "2026-12-05T20:56:04.649304+00:00",
       "sha256": "58484c31167bf0d17db446ffece0f961766d5028e78cb5ee45bb99f0c1d7ab4e",
       "bytes": 93090
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-23",
-      "fetched_at": "2026-12-05T17:55:45.885653+00:00",
+      "fetched_at": "2026-12-05T20:56:04.651046+00:00",
       "sha256": "bc1f9495646d68a5b492c3ded09b998b055c0c0d28053f14054bcdc95f95d512",
       "bytes": 18579
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-24",
-      "fetched_at": "2026-12-05T17:55:45.898306+00:00",
+      "fetched_at": "2026-12-05T20:56:04.715525+00:00",
       "sha256": "e77ad9b528e1982133949c06d7514294175b6a26e551c067393f99c35a442275",
       "bytes": 94564
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-25",
-      "fetched_at": "2026-12-05T17:55:45.937361+00:00",
+      "fetched_at": "2026-12-05T20:56:04.644796+00:00",
       "sha256": "ab2d8bef8cf4af2e1a68bb5e9342802a312f396068210973cde423263b3ba855",
       "bytes": 38724
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-26",
-      "fetched_at": "2026-12-05T17:55:45.975572+00:00",
+      "fetched_at": "2026-12-05T20:56:04.717487+00:00",
       "sha256": "61688bbc82270ae5dd14e56a1e588693c1ce8c01cd3dc2b83eb56abc89ecf30d",
       "bytes": 28210
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-27",
-      "fetched_at": "2026-12-05T17:55:45.979424+00:00",
+      "fetched_at": "2026-12-05T20:56:04.751864+00:00",
       "sha256": "9f02f092aaf99db74be260a213fb960a6fa116236fe7625fa9a994a7ef654e60",
       "bytes": 69219
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-28",
-      "fetched_at": "2026-12-05T17:55:45.999945+00:00",
+      "fetched_at": "2026-12-05T20:56:04.800461+00:00",
       "sha256": "4f9b4bbf6fe5531ffb3daf953cf69c58a1628bb75c3c0a2316e40832bea5e7a6",
       "bytes": 32797
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-29",
-      "fetched_at": "2026-12-05T17:55:46.009945+00:00",
+      "fetched_at": "2026-12-05T20:56:04.812154+00:00",
       "sha256": "70d61781111204ae332dbf3d1036d71c6fcfff515aa4b279895f9a04a06ef668",
       "bytes": 93173
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-30",
-      "fetched_at": "2026-12-05T17:55:46.013217+00:00",
+      "fetched_at": "2026-12-05T20:56:04.692467+00:00",
       "sha256": "c8e0b73416092cf61a71f186286655201c3990e390a9a4f8e6314868bb754d7a",
       "bytes": 26751
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-10-31",
-      "fetched_at": "2026-12-05T17:55:46.060491+00:00",
+      "fetched_at": "2026-12-05T20:56:04.740887+00:00",
       "sha256": "8a03e41734a0597c2f59c0c953db6be4bfdc34da25a21ca8034035d9dd703298",
       "bytes": 78689
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-01",
-      "fetched_at": "2026-12-05T17:55:46.091708+00:00",
+      "fetched_at": "2026-12-05T20:56:04.872681+00:00",
       "sha256": "d900da4461ecb43ca83109bfe502cba7beb5fe18124231e59993045cc4d70591",
       "bytes": 44304
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-02",
-      "fetched_at": "2026-12-05T17:55:46.097875+00:00",
+      "fetched_at": "2026-12-05T20:56:04.908471+00:00",
       "sha256": "1ed1043fbd544f506731eb373546bd12814447580fa29efd7e91145d7aa6698d",
       "bytes": 29254
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-03",
-      "fetched_at": "2026-12-05T17:55:46.117288+00:00",
+      "fetched_at": "2026-12-05T20:56:04.897179+00:00",
       "sha256": "c97f41f277c3132ed4d869d3d130332ad3083cbdc77a0fb5d365c540a929e545",
       "bytes": 88247
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-04",
-      "fetched_at": "2026-12-05T17:55:46.124492+00:00",
+      "fetched_at": "2026-12-05T20:56:04.893279+00:00",
       "sha256": "8097561f4bf06abaa8e2a5c12b276370be89f7bf8b0bc6dd52fd26024066cea5",
       "bytes": 29762
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-05",
-      "fetched_at": "2026-12-05T17:55:46.148268+00:00",
+      "fetched_at": "2026-12-05T20:56:04.985348+00:00",
       "sha256": "8957add75aaf23b3a3172c2a1d77bf259c9eb7cec650fd47c4975d9cc3fba9c9",
       "bytes": 85807
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-06",
-      "fetched_at": "2026-12-05T17:55:46.167091+00:00",
+      "fetched_at": "2026-12-05T20:56:04.964259+00:00",
       "sha256": "dc7866fcf95995240de83387d2da6c9a4fa3ef7d5ad2b52f4c53982d64d306db",
       "bytes": 25440
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-07",
-      "fetched_at": "2026-12-05T17:55:46.219747+00:00",
+      "fetched_at": "2026-12-05T20:56:05.090516+00:00",
       "sha256": "e4ae84ddc7fb10ad4cf285acd29e517255d179b0db806fbb51964b2abf90b1cb",
       "bytes": 94137
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-08",
-      "fetched_at": "2026-12-05T17:55:46.218515+00:00",
+      "fetched_at": "2026-12-05T20:56:04.945573+00:00",
       "sha256": "0b4e3b387db7be03017772017cdf63fd032d57a64a2ec7a759f28d5ffb7d4c0d",
       "bytes": 44228
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-09",
-      "fetched_at": "2026-12-05T17:55:46.232341+00:00",
+      "fetched_at": "2026-12-05T20:56:05.062597+00:00",
       "sha256": "983a3603add9e853a8acc563072339a7f076a102c9b36d9de7d9f4b701860379",
       "bytes": 18566
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-10",
-      "fetched_at": "2026-12-05T17:55:46.237347+00:00",
+      "fetched_at": "2026-12-05T20:56:05.052348+00:00",
       "sha256": "c9f7a8c6b713b56e3c790660ce77701b0754dd4102d91318abe1423f2e27a8d1",
       "bytes": 46529
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-11",
-      "fetched_at": "2026-12-05T17:55:46.265960+00:00",
+      "fetched_at": "2026-12-05T20:56:05.100856+00:00",
       "sha256": "6c44cca90274b0a27af45992067a331c8234326f7d84eddc93ab8866c034111b",
       "bytes": 47746
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-12",
-      "fetched_at": "2026-12-05T17:55:46.287551+00:00",
+      "fetched_at": "2026-12-05T20:56:05.090594+00:00",
       "sha256": "52b56261e3a17c07b25ff3195f0adfa35d37f365f32d9322a4e5b972b0b9bcea",
       "bytes": 83075
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-13",
-      "fetched_at": "2026-12-05T17:55:46.327539+00:00",
+      "fetched_at": "2026-12-05T20:56:05.142359+00:00",
       "sha256": "95be402c1e1938f5bd795075b9b5c39c3830d5c7c2847914604c7856aa928916",
       "bytes": 15357
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-14",
-      "fetched_at": "2026-12-05T17:55:46.360237+00:00",
+      "fetched_at": "2026-12-05T20:56:05.244931+00:00",
       "sha256": "ead88d1dcacf95985a71a2704af4610a00fbc1cb5201698683dee376ce5f0385",
       "bytes": 101295
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-15",
-      "fetched_at": "2026-12-05T17:55:46.349881+00:00",
+      "fetched_at": "2026-12-05T20:56:05.210778+00:00",
       "sha256": "6193d25c041698ca0fb148e5395f4cb91e05afcc4e5558dd3af0ac79e781dbf1",
       "bytes": 38843
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-16",
-      "fetched_at": "2026-12-05T17:55:46.356848+00:00",
+      "fetched_at": "2026-12-05T20:56:05.258977+00:00",
       "sha256": "1275779459a0ffd2fb7ae78404f0ac05813e8e8d64e4c68e6f6ac84f544700ec",
       "bytes": 14598
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-17",
-      "fetched_at": "2026-12-05T17:55:46.383394+00:00",
+      "fetched_at": "2026-12-05T20:56:05.149135+00:00",
       "sha256": "2667e20749ff7e4eab4b89a1efd5069226a6585ee706337670de95c10e4602c4",
       "bytes": 91851
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-18",
-      "fetched_at": "2026-12-05T17:55:46.392829+00:00",
+      "fetched_at": "2026-12-05T20:56:05.140726+00:00",
       "sha256": "6974d5175f4d2a74ee11c864de1ace8c5787e60afe659cf5e49eefd839bbbf0b",
       "bytes": 20944
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-19",
-      "fetched_at": "2026-12-05T17:55:46.456491+00:00",
+      "fetched_at": "2026-12-05T20:56:05.201929+00:00",
       "sha256": "771b7357a7606c61ef9c56ca2166f405038b8460e911ee78d86c87760ef3b99f",
       "bytes": 88791
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-20",
-      "fetched_at": "2026-12-05T17:55:46.463296+00:00",
+      "fetched_at": "2026-12-05T20:56:05.228286+00:00",
       "sha256": "9e87309ca01b23e52143524d2261b27093130ce13ec38585a984418bc74fbb30",
       "bytes": 2501
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-21",
-      "fetched_at": "2026-12-05T17:55:46.478542+00:00",
+      "fetched_at": "2026-12-05T20:56:05.205590+00:00",
       "sha256": "3887cba45e0be46228cc42520cb28cee75799511d1ea2bb548bfb4cb446d6a65",
       "bytes": 124406
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-22",
-      "fetched_at": "2026-12-05T17:55:46.481952+00:00",
+      "fetched_at": "2026-12-05T20:56:05.242403+00:00",
       "sha256": "30caf37fbc4fcea80e894eefa3d04e3334ba6b867233f072fdca6660473af685",
       "bytes": 41534
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-23",
-      "fetched_at": "2026-12-05T17:55:46.492616+00:00",
+      "fetched_at": "2026-12-05T20:56:05.246386+00:00",
       "sha256": "b874296426c5a762b5abba015462946eb49f753e968b0a8394cb2334343a23e5",
       "bytes": 44780
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-24",
-      "fetched_at": "2026-12-05T17:55:46.513914+00:00",
+      "fetched_at": "2026-12-05T20:56:05.259986+00:00",
       "sha256": "4aa30bcc4325be9bb997b30ceb6e6bd6e67f54a7564cace39aaaf35620aa5443",
       "bytes": 11671
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-25",
-      "fetched_at": "2026-12-05T17:55:46.587298+00:00",
+      "fetched_at": "2026-12-05T20:56:05.277209+00:00",
       "sha256": "0b5c12cc0da7a775155411919749daf24ce2200e4457800efbe2d780aeba4afe",
       "bytes": 100349
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-26",
-      "fetched_at": "2026-12-05T17:55:46.584898+00:00",
+      "fetched_at": "2026-12-05T20:56:05.284799+00:00",
       "sha256": "30e1e53025f899b2b5ddae3dff6e746de88281bf1a7029983df77e204fdacc94",
       "bytes": 2501
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-27",
-      "fetched_at": "2026-12-05T17:55:46.599857+00:00",
+      "fetched_at": "2026-12-05T20:56:05.298129+00:00",
       "sha256": "f47718f441a0ea22dd40965381fab7ac833eb551addf6390963e21ccc8efe45b",
       "bytes": 111591
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-28",
-      "fetched_at": "2026-12-05T17:55:46.597039+00:00",
+      "fetched_at": "2026-12-05T20:56:05.281997+00:00",
       "sha256": "bc6c1f03e57b0fcef11fcaada64df7d558f6c2708aeb89aa5d30790c9e3cb3ba",
       "bytes": 86431
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-29",
-      "fetched_at": "2026-12-05T17:55:46.595555+00:00",
+      "fetched_at": "2026-12-05T20:56:05.289884+00:00",
       "sha256": "3e008102fa1b097eeafe77ba04ab6166bff3d41e4dedc3188d493a3fbf59bfdb",
       "bytes": 17663
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-11-30",
-      "fetched_at": "2026-12-05T17:55:46.626596+00:00",
+      "fetched_at": "2026-12-05T20:56:05.293427+00:00",
       "sha256": "f70126208c105d8ea4f190de68d4fc0a18f3ccea725cb7ef3fed67149b47cce5",
       "bytes": 37884
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-12-01",
-      "fetched_at": "2026-12-05T17:55:46.694340+00:00",
+      "fetched_at": "2026-12-05T20:56:05.316294+00:00",
       "sha256": "d20c3dd91bcb0d550b456dcad77a713f1cc6c6a5af471081a8727b144d9a8df6",
       "bytes": 69854
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-12-02",
-      "fetched_at": "2026-12-05T17:55:46.700783+00:00",
+      "fetched_at": "2026-12-05T20:56:05.311644+00:00",
       "sha256": "80e9a545c92dbbe07dbbd7296dce9d05936425e1e98c5e3b3a8016a96d4334b8",
       "bytes": 24279
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-12-03",
-      "fetched_at": "2026-12-05T17:55:46.718107+00:00",
+      "fetched_at": "2026-12-05T20:56:05.330137+00:00",
       "sha256": "df891aa9d1430a1cac7f6f400f9225848d7f246ad0360bd026acff918618416c",
       "bytes": 86783
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-12-04",
-      "fetched_at": "2026-12-05T17:55:46.641369+00:00",
+      "fetched_at": "2026-12-05T20:56:05.325245+00:00",
       "sha256": "d9b163129462959a84cbf81a4b9bf19d59c896dcc85aee4614df338a00b8fbfd",
       "bytes": 35217
     },
     {
       "url": "https://api-web.nhle.com/v1/score/2026-12-05",
-      "fetched_at": "2026-12-05T17:55:46.643756+00:00",
-      "sha256": "96fce5a3340bda4adbcc7d74f9ab6f5f88c968dbccbd3c2f7e9a91c2bbd95f1d",
-      "bytes": 41511
+      "fetched_at": "2026-12-05T20:56:05.327112+00:00",
+      "sha256": "b984d60e8cbe8cf941871df45b894eed27e40423aa4107a1b5436c7ac5dc42dc",
+      "bytes": 50535
     },
     {
       "url": "https://peter-tanner.com/moneypuck/downloads/shots_2026.zip",
-      "fetched_at": "2026-12-05T17:55:46.872811+00:00",
+      "fetched_at": "2026-12-05T20:56:05.439683+00:00",
       "sha256": "ac0c2d546d8763553ca3d8e1aebd75737e913360561c78fc9f9bd55789b71dee",
       "bytes": 6183994
     }
